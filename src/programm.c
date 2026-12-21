@@ -31,7 +31,7 @@ int shell(int argc, char** argv) {
 
 
         //printf("msdos:$ ");
-        printf("%s$", get_prompt_string());
+        printf("%s ", get_prompt_string());
 
 
         char line[2048];
