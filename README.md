@@ -1,5 +1,5 @@
 # dos-template
-small bash shell for dos
+small unix like shell for dos
 
 ## install necessary tools(debian)
 1. sudo apt install \
