@@ -3,33 +3,35 @@
 
 int shell(int argc, char** argv) {
     puts("welcome to the unix like shell for dos");
+    #ifdef DEBUG
+            puts("debug build");
+    #endif
 
-    if (argc > 0) {
+    if (argc > 1) {
         isRunning = false;
         // one time execution
+
+
 
         #ifdef DEBUG
             puts("one time execution");
         #endif
     }
 
-    // stay in the shell permanent
+    // interactive mode
     while (isRunning) {
-        char *input = NULL;
+        fflush(stdout);
 
-        puts("msdos$ ");
+        printf("msdos$ ");
 
-        // allocations as mcuh space on the heap as needed and also gets tabs and space 
-        if (scanf("%m[^\n]", &input) != 1) {
-            free(input);
-            break;
-        }
+        // allocations as much space on the heap as needed and also gets tabs and space 
+        char line[2048];
+
+        fgets(line, sizeof(line), stdin);
 
         #ifdef DEBUG
-            printf("%s\n", input);
+            printf("%s\n", line);
         #endif
-
-        free(input);
 
     }
 
