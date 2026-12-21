@@ -1,17 +1,17 @@
 #include "programm.h"
 #include <stdlib.h>
 #include "interpreter.h"
+#include "utils.h"
 
 int shell(int argc, char** argv) {
     puts("welcome to the unix like shell for dos");
     #ifdef DEBUG
             puts("debug build");
-    #endif
-
-    #if defined(__DJGPP__)
-        puts("MS-DOS");
-    #elif defined(__unix__)
-        puts("Unix Like OS");
+        #if defined(__DJGPP__)
+            puts("MS-DOS");
+        #elif defined(__unix__)
+            puts("Unix Like OS");
+        #endif
     #endif
 
     if (argc > 1) {
@@ -30,7 +30,9 @@ int shell(int argc, char** argv) {
         fflush(stdout);
 
 
-        printf("msdos:$ ");
+        //printf("msdos:$ ");
+        printf("%s$", get_prompt_string());
+
 
         char line[2048];
 
