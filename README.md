@@ -1,5 +1,5 @@
 # dos-template
-this is a template for creating ms dos software and testing it via dosbox
+small bash shell for dos
 
 ## install necessary tools(debian)
 1. sudo apt install \
