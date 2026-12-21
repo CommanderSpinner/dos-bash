@@ -30,7 +30,7 @@ int shell(int argc, char** argv) {
         fgets(line, sizeof(line), stdin);
 
         #ifdef DEBUG
-            printf("%s\n", line);
+            printf("debug output: %s\n", line);
         #endif
 
     }
