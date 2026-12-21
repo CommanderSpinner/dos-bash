@@ -27,6 +27,11 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 # Application
 add_executable(dosapp ${SOURCES})
 
+# Define DEBUG only for Debug builds
+target_compile_definitions(dosapp PRIVATE
+    $<$<CONFIG:Debug>:DEBUG>
+)
+
 add_custom_command(
     TARGET dosapp
     POST_BUILD
