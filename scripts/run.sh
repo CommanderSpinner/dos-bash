@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -euo pipefail
+
 # cd to script root
 cd "$(dirname "$(realpath "${BASH_SOURCE[0]}")")"
 
