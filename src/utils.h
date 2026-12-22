@@ -17,7 +17,7 @@
 
 
 static inline char* get_prompt_string() {
-     static char prompt_string[150];
+     static char prompt_string[450];
     char username[50] = "user";
     char hostname[50] = "localhost";
     char path[300] = "";
