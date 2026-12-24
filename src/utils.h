@@ -1,5 +1,9 @@
 #pragma once
 
+#if defined(__unix__) && !defined(_POSIX_C_SOURCE) && !defined(_GNU_SOURCE)
+    #define _POSIX_C_SOURCE 200809L
+#endif
+
 #include <stdio.h>
 
 #if defined(__DJGPP__)

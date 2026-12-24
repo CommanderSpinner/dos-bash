@@ -1,7 +1,8 @@
+
+#include "utils.h"
 #include "programm.h"
 #include <stdlib.h>
 #include "interpreter.h"
-#include "utils.h"
 
 int shell(int argc, char** argv) {
     puts("welcome to the unix like shell for dos");
