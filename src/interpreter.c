@@ -2,6 +2,7 @@
 
 char* commands[] = {
     "exit",
+
 };
 
 bool interpret(char* line) {
@@ -13,6 +14,7 @@ bool interpret(char* line) {
         if (strcmp(line, commands[i]) == 0) {
             execute(line);
         } else {
+            // possibli checke later on if a execution via system() would work
             printf("unrecognised command\n");
         }
     }
